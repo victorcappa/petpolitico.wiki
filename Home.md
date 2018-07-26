@@ -1,2 +1,2 @@
-PetPolítico é o nome de desenvolvimento do jogo 'Meu Político de Estimação', que será lançado para Android e IOS em Setembro/2018.
+![Mr. Nine - primeiro personagem](https://www.dropbox.com/s/tuom1xw5wclhrr3/Mr-Nine.png?dl=0)PetPolítico é o nome de desenvolvimento do jogo 'Meu Político de Estimação', que será lançado para Android e IOS em Setembro/2018.
 Até o momento, o desenvolvimento levou 3 meses.
