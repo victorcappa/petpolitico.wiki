@@ -17,3 +17,5 @@ Criação de um novo personagem:
 8 - Incluir nas classes de cada Interação
 
 9 - Incluir na classe NaScene
+
+10 - Alinhas tudo incluso nas classes, com o Unity e managers
