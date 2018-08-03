@@ -18,6 +18,6 @@ Criação de um novo personagem:
 
 9 - Incluir na classe NaScene
 
-10 - Alinhas tudo incluso nas classes, com o Unity e managers
+10 - Alinhas tudo incluso nas classes, com o Unity e managers (EM TODOS OS CANVAS)
 
 11 - Adicionar personagem na classe GameManager
