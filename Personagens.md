@@ -23,4 +23,5 @@
 5. Canvas InteraInflu
 6. Canvas InteraFicha
 7. GameManager
+8. ALINHAR INFORMAÇÕES EM SEUS RESPECTIVOS MANAGERS
 
