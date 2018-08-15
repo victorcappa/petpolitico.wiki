@@ -16,7 +16,7 @@
 
 ## **UNITY:**
 
-1. CanvasDentroJogo - partido, selecaoPersonagens, PersonagensNaScene
+1. CanvasDentroJogo - partido, selecaoPersonagens, PersonagensNaScene, JornalEleiçoes;
 2. CanvasEscolhaDebates
 3. CanvasDebatesEleicoes
 4. Canvas InteraPop
