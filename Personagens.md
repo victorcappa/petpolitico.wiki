@@ -1,25 +1,26 @@
-Criação de um novo personagem:
+**# Criação de um novo personagem:**
 
-1 - Criar personagem dentro do partido, seleção de personagens e na Scene (Unity)
+## **CLASSES: **
 
-2 - Criar status com playerPrefs para esse personagem (popularidade, ficha limpa, influencia e cargos)
+1. Status Popularidade, Influencia, Ficha Limpa, Cargos;
+2. Partido;
+3. SelecaoPersonagens;
+4. NaScene;
+5. GameManager;
+6. InteraFicha, InteraInflu, InteraPop;
+7. StatusBatalha;
+8. SistemaBatalhas;
+9. ConvocaEleicoes;
+10. PartidoInimigo;
+11. DesbloqueioPersonagem;
 
-3 - Incluir personagem no status Batalha
+## **UNITY:**
 
-4 - incluir personagem na classe Partido
+1. CanvasDentroJogo - partido, selecaoPersonagens, PersonagensNaScene
+2. CanvasEscolhaDebates
+3. CanvasDebatesEleicoes
+4. Canvas InteraPop
+5. Canvas InteraInflu
+6. Canvas InteraFicha
+7. GameManager
 
-5 - Incluir personagem na classe SelecaoPersonagens
-
-6 - Incluir personagem no Partido e na Scene das batalhas
-
-7 - Incluir na classe StatusBatalhas e Sistema de Batalhas
-
-8 - Incluir nas classes de cada Interação
-
-9 - Incluir na classe NaScene
-
-10 - Alinhas tudo incluso nas classes, com o Unity e managers (EM TODOS OS CANVAS)
-
-11 - Adicionar personagem na classe GameManager
-
-12 - Incluir na classe ConvocaEleicoes
