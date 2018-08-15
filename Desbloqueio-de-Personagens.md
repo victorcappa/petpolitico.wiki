@@ -11,7 +11,7 @@ Ele é liberado para compra.
 
 **## UNITY:**
 
-No canvas DentroDoJogo, no painel da escolha de personagem, colocar o swapSprite, com o block para disabled e não deixar o botao como interactable;
-No Canvas EscolhaDebates, temos o painel com todos os personagens desbloqueáveis (Cada personagem possuí o script debates; cada personagem ativa o canvas debateEleicoes para sua respectiva batalha)
+1. No canvas DentroDoJogo, no painel da escolha de personagem, colocar o swapSprite, com o block para disabled e não deixar o botao como interactable;
+2. No Canvas EscolhaDebates, temos o painel com todos os personagens desbloqueáveis (Cada personagem possuí o script debates; cada personagem ativa o canvas debateEleicoes para sua respectiva batalha)
 
 
