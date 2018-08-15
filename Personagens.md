@@ -21,3 +21,5 @@ Criação de um novo personagem:
 10 - Alinhas tudo incluso nas classes, com o Unity e managers (EM TODOS OS CANVAS)
 
 11 - Adicionar personagem na classe GameManager
+
+12 - Incluir na classe ConvocaEleicoes
