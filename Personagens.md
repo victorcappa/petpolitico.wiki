@@ -13,6 +13,7 @@
 9. ConvocaEleicoes;
 10. PartidoInimigo;
 11. DesbloqueioPersonagem;
+12. InfoPolitico
 
 ## **UNITY:**
 
@@ -24,4 +25,6 @@
 6. Canvas InteraFicha
 7. GameManager
 8. ALINHAR INFORMAÇÕES EM SEUS RESPECTIVOS MANAGERS
+9. Painel Info Político
+
 
