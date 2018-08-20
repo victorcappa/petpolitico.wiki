@@ -17,17 +17,15 @@
 
 ## **UNITY:**
 
-1. CanvasDentroJogo - partido, selecaoPersonagens, PersonagensNaScene, JornalEleiçoes;
+1. CanvasDentroJogo - partido, selecaoPersonagens, PersonagensNaScene, JornalEleiçoes, Jornal Impeachment;
 2. CanvasEscolhaDebates
 3. CanvasDebatesEleicoes
-4. Canvas InteraPop
-5. Canvas InteraInflu
-6. Canvas InteraFicha
-7. GameManager
-8. ALINHAR INFORMAÇÕES EM SEUS RESPECTIVOS MANAGERS
-9. Painel Info Político e info politico manager
+4. GameManager
+5. ALINHAR INFORMAÇÕES EM SEUS RESPECTIVOS MANAGERS
+6. Painel Info Político e info politico manager
+7. Onde tem botão com 'Ativar Personagem x e Desativar Personagem Y
 
 // --------- DETALHES ------- //
 
-Ficar atendo aos números de índice (cargos, desbloqueio etc).
+Ficar atendo aos números de índice (cargos, partido, selecao personagens,).
 Ver a tabela no arquivo Indice personagens
