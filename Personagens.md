@@ -25,6 +25,6 @@
 6. Canvas InteraFicha
 7. GameManager
 8. ALINHAR INFORMAÇÕES EM SEUS RESPECTIVOS MANAGERS
-9. Painel Info Político
+9. Painel Info Político e info politico manager
 
 
