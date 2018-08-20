@@ -27,4 +27,7 @@
 8. ALINHAR INFORMAÇÕES EM SEUS RESPECTIVOS MANAGERS
 9. Painel Info Político e info politico manager
 
+// --------- DETALHES ------- //
 
+Ficar atendo aos números de índice (cargos, desbloqueio etc).
+Ver a tabela no arquivo Indice personagens
