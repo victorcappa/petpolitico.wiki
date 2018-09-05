@@ -39,4 +39,10 @@ A divisão inicial de status de debates é feita a partir do **tipo de cada pol�
 
 Com o passar de levels, os status vão aumentando a partir da seguinte fórmula:
 
-statusDeBatalha = x + (2 * level)
+statusDeBatalha = x + (2 * level) --> para Apoio da Midia, Confiança e Retórica
+statusDeBatalha = x + (10 * level) --> para Autoridade
+
+
+---------------- // --------------------------------
+
+O único status que é um int, é a Confiança; todos os outros são guardados em FLOAT
