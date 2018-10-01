@@ -14,6 +14,10 @@
 10. PartidoInimigo;
 11. DesbloqueioPersonagem;
 12. InfoPolitico
+13. Impeachment
+14. Partido Batalha
+15 (se for desbloqueavel no konami code) - DesblockDebate
+16 (se for desbloqueavel no konami code) - KONAMI CODE
 
 ## **UNITY:**
 
@@ -24,6 +28,7 @@
 5. ALINHAR INFORMAÇÕES EM SEUS RESPECTIVOS MANAGERS
 6. Painel Info Político e info politico manager
 7. Onde tem botão com 'Ativar Personagem x e Desativar Personagem Y
+8 - Urna Secreta
 
 // --------- DETALHES ------- //
 
