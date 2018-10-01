@@ -18,6 +18,7 @@
 14. Partido Batalha
 15 (se for desbloqueavel no konami code) - DesblockDebate
 16 (se for desbloqueavel no konami code) - KONAMI CODE
+17 - SobreInsigneas
 
 ## **UNITY:**
 
@@ -29,7 +30,7 @@
 6. Painel Info Político e info politico manager
 7. Onde tem botão com 'Ativar Personagem x e Desativar Personagem Y
 8 - Urna Secreta
-
+9 - Sobre Insigneas
 // --------- DETALHES ------- //
 
 Ficar atendo aos números de índice (cargos, partido, selecao personagens,).
