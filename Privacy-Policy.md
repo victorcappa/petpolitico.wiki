@@ -1,91 +1,58 @@
-<div class="privacy-policy">
+Privacy Policy
 
-<h1>Privacy Policy</h1>
+Victor de Souza built the Meu Político de Estimação app as a Free app. This SERVICE is provided by Victor de Souza at no cost and is intended for use as is.
 
-<section id="privacy-information-we-collect">
-    <h3>What information do we collect?</h3>
-    <p>We collect information from you when you register on our site, place an order, subscribe to our newsletter, respond to a survey or fill out a form.</p>
-    <p>When ordering or registering on our site, as appropriate, you may be asked to enter your: name, e-mail address, mailing address, phone number, credit card information or social security number. You may, however, visit our site anonymously.
-    Google, as a third party vendor, uses cookies to serve ads on your site. Google's use of the DART cookie enables it to serve ads to your users based on their visit to your sites and other sites on the Internet. Users may opt out of the use of the DART cookie by visiting the Google ad and content network privacy policy.</p>
-</section>
+This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
 
-<section id="privacy-information-use">
-    <h3>What do we use your information for?</h3>
-    <p>Any of the information we collect from you may be used in one of the following ways:</p>
-    <ul>
-        <li>To personalize your experience. Your information helps us to better respond to your individual needs.</li>
-        <li>To improve our website. We continually strive to improve our website offerings based on the information and feedback we receive from you.</li>
-        <li>To improve customer service. Your information helps us to more effectively respond to your customer service requests and support needs.</li>
-        <li>To process transactions</li>
-    </ul>
-    
-    <p>Your information, whether public or private, will not be sold, exchanged, transferred, or given to any other company for any reason whatsoever, without your consent, other than for the express purpose of delivering the purchased product or service requested, to administer a contest, promotion, survey or other site feature or to send periodic emails.</p>
-    
-    <p>The email address you provide for order processing, may be used to send you information and updates pertaining to your order, in addition to receiving occasional company news, updates, related product or service information, etc.</p>
-    
-    <p><strong>Note:</strong> If at any time you would like to unsubscribe from receiving future emails, we include detailed unsubscribe instructions at the bottom of each email.</p>
-</section>
+If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the Service. I will not use or share your information with anyone except as described in this Privacy Policy.
 
-<section id="privacy-protection">
-    <h3>How do we protect your information?</h3>
-    <p>We implement a variety of security measures to maintain the safety of your personal information when you place an order or enter, submit, or access your personal information.</p>
-    <p>We offer the use of a secure server. All supplied sensitive/credit information is transmitted via Secure Socket Layer (SSL) technology and then encrypted into our Database to be only accessed by those authorized with special access rights to our systems, and are required to?keep the information confidential.</p>
-    <p>After a transaction, your private information (credit cards, social security numbers, financials, etc.) will not be kept on file for more than 60 days.</p>
-</section>
+The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible at Meu Político de Estimação unless otherwise defined in this Privacy Policy.
 
-<section id="privacy-cookies">
-    <h3>Do we use cookies?</h3>
-    <p>Yes. Cookies are small files that a site or its service provider transfers to your computers hard drive through your Web browser (if you allow them) that enable the sites or service providers systems to recognize your browser and capture and remember certain information</p>
-    <p>We use cookies to help us remember and process the items in your shopping cart, understand and save your preferences for future visits, keep track of advertisements and compile aggregate data about site traffic and site interaction so that we can offer better site experiences and tools in the future. We may contract with third-party service providers to assist us in better understanding our site visitors. These service providers are not permitted to use the information collected on our behalf except to help us conduct and improve our business.</p>
-    <p>If you prefer, you can choose to have your computer warn you each time a cookie is being sent, or you can choose to turn off all cookies via your browser settings. Like most websites, if you turn your cookies off, some of our services may not function properly. However, you can still place orders over the telephone or by contacting customer service.</p>
-</section>
+Information Collection and Use
 
-<section id="privacy-disclose-third-party">
-    <h3>Do we disclose any information to outside parties?</h3>
-    <p>We do not sell, trade, or otherwise transfer to outside parties your personally identifiable information. This does not include trusted third parties who assist us in operating our website, conducting our business, or servicing you, so long as those parties agree to keep this information confidential. We may also release your information when we believe release is appropriate to comply with the law, enforce our site policies, or protect ours or others rights, property, or safety. However, non-personally identifiable visitor information may be provided to other parties for marketing, advertising, or other uses.</p>
-</section>
+For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information, including but not limited to none. The information that I request will be retained on your device and is not collected by me in any way.
 
-<section id="privacy-third-party-links">
-    <h3>Third party links</h3>
-    <p>Occasionally, at our discretion, we may include or offer third party products or services on our website. These third party sites have separate and independent privacy policies. We therefore have no responsibility or liability for the content and activities of these linked sites. Nonetheless, we seek to protect the integrity of our site and welcome any feedback about these sites.</p>
-</section>
+The app does use third party services that may collect information used to identify you.
 
-<section id="privacy-california">
-    <h3>California Online Privacy Protection Act Compliance</h3>
-    <p>Because we value your privacy we have taken the necessary precautions to be in compliance with the California Online Privacy Protection Act. We therefore will not distribute your personal information to outside parties without your consent.</p>
-    <p>As part of the California Online Privacy Protection Act, all users of our site may make any changes to their information at anytime by logging into their control panel and going to the 'Edit Profile' page.</p>
-</section>
+Link to privacy policy of third party service providers used by the app
 
-<section id="privacy-coppa-complicance">
-    <h3>Children's Online Privacy Protection Act Compliance</h3>
-    <p>We are in compliance with the requirements of COPPA (Childrens Online Privacy Protection Act), we do not collect any information from anyone under 13 years of age. Our website, products and services are all directed to people who are at least 13 years old or older.</p>
-</section>
+Google Play Services
+Log Data
 
-<section id="privacy-online">
-    <h3>Online Privacy Policy Only</h3>
-    <p>This online privacy policy applies only to information collected through our website and not to information collected offline.</p>
-</section>
+I want to inform you that whenever you use my Service, in a case of an error in the app I collect data and information (through third party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics.
 
-<section id="privacy-consent">
-    <h3>Your Consent</h3>
-    <p>By using our site, you consent to our web site privacy policy.</p>
-</section>
+Cookies
 
-<section id="privacy-changes">
-    <h3>Changes to our Privacy Policy</h3>
-    <p>If we decide to change our privacy policy, we will post those changes on this page, send an email notifying you of any changes, and/or update the Privacy Policy modification date below.</p>
-</section>
+Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.
 
-<section id="privacy-contact-us">
-    <h3>Contacting Us</h3>
-    <p>If there are any questions regarding this privacy policy you may contact us using the information below.</p>
-    <address class="site-address">
-        <span class="url">http://https://github.com/victorcappa/petpolitico/</span> <br />
-        <span class="name">Victor Cappa</span> <br />
-        <span class="phone">11963513745</span> <br />
-        <span class="street-address">Avenida 9 de Julho</span> <br />
-        <span class="city-state-zip">São Paulo</span>
-        <span class="country">Brasil</span> <br />
-    </address>
-</section>
-</div>
+This Service does not use these “cookies” explicitly. However, the app may use third party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
+
+Service Providers
+
+I may employ third-party companies and individuals due to the following reasons:
+
+To facilitate our Service;
+To provide the Service on our behalf;
+To perform Service-related services; or
+To assist us in analyzing how our Service is used.
+I want to inform users of this Service that these third parties have access to your Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
+
+Security
+
+I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.
+
+Links to Other Sites
+
+This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+
+Children’s Privacy
+
+These Services do not address anyone under the age of 13. I do not knowingly collect personally identifiable information from children under 13. In the case I discover that a child under 13 has provided me with personal information, I immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact me so that I will be able to do necessary actions.
+
+Changes to This Privacy Policy
+
+I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately after they are posted on this page.
+
+Contact Us
+
+If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me.
